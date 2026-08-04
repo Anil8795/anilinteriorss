@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anil Interiors, Bespoke Interiors &amp; Custom Woodwork</title>
+<meta name="description" content="Bespoke wardrobes, kitchens and wooden interiors engineered for homes that are meant to last.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#hero" class="logo" aria-label="Anil Interiors home">
+      <span class="logo-text">Anil Interiors</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#hero" class="nav-link is-active">Home</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#founder" class="nav-link">Meet Anil</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="nav-links-mobile" id="navLinksMobile" aria-label="Primary mobile">
+    <a href="#hero" class="nav-link is-active">Home</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#founder" class="nav-link">Meet Anil</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+
+  <div class="hero-media">
+    <video
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto">
+      <source src="assets/hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-fallback-bg" aria-hidden="true"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal" style="--delay:0ms">Custom Interiors · Est. Craftsmanship</p>
+
+    <h1 class="hero-title reveal" style="--delay:80ms">
+      Woodwork engineered for<br class="br-desktop">
+      homes built to be lived in<br class="br-desktop">
+      for decades.
+    </h1>
+
+    <p class="hero-subtitle reveal" style="--delay:180ms">
+      We design and build wardrobes, kitchens, and wooden interiors with
+      precision joinery and material honesty, every detail measured
+      against a single standard: does it hold up in a real home, for real years.
+    </p>
+
+    <div class="hero-actions reveal" style="--delay:280ms">
+      <a href="https://wa.me/918795313336" class="btn btn-primary" target="_blank" rel="noopener">
+        Book Free Site Visit
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-cue" aria-hidden="true">
+    <span class="scroll-line"></span>
+  </div>
+</section>
+
+<!-- ============ OUR PROJECTS ============ -->
+<section class="projects" id="projects">
+
+  <div class="projects-header">
+    <h2 class="section-title">Our Projects</h2>
+    <p class="section-subtitle">A sample of our projects.</p>
+  </div>
+
+  <div class="projects-scroller" id="projectsScroller">
+
+    <!-- 01 - Tropical Mural Living Room -->
+    <article class="project-slide">
+      <div class="project-card">
+        <div class="project-gallery">
+          <div class="gallery-slide is-active"><img src="assets/projects/tropical-01-wide.jpg" alt="Living room with hand-painted tropical mural, arched niches and lake view balcony" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/tropical-02-pillar.jpg" alt="Sculpted blush feature column beside the tropical mural wall" loading="lazy"></div>
+          <button class="gallery-arrow prev" aria-label="Previous image" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="gallery-arrow next" aria-label="Next image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="gallery-counter">1 / 2</div>
+        </div>
+        <div class="project-content">
+          <p class="project-index">01 / 07</p>
+          <h3 class="project-title">Tropical Mural Living Room</h3>
+          <p class="project-desc">
+            A living room built around a hand-painted botanical mural and a sculpted feature
+            column. Arched wall niches and a private balcony view complete the space, giving it
+            a resort-like calm without losing everyday comfort.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 - Traditional Pooja Unit and Wood Entry -->
+    <article class="project-slide">
+      <div class="project-card">
+        <div class="project-gallery">
+          <div class="gallery-slide is-active"><img src="assets/projects/pooja-01-entry.jpg" alt="Brass-detailed wood pooja unit and entry foyer with round mirror feature" loading="lazy"></div>
+        </div>
+        <div class="project-content">
+          <p class="project-index">02 / 07</p>
+          <h3 class="project-title">Traditional Pooja Unit and Wood Entry</h3>
+          <p class="project-desc">
+            A brass-detailed pooja unit set into a dark wood entry frame, paired with a circular
+            mirror feature. The joinery carries a traditional character while staying quietly
+            integrated into the home's foyer.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 - Taupe Modular Kitchen and Utility -->
+    <article class="project-slide">
+      <div class="project-card">
+        <div class="project-gallery">
+          <div class="gallery-slide is-active"><img src="assets/projects/kitchen-01-taupe.jpg" alt="Glossy taupe U-shaped modular kitchen with tiled backsplash" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/kitchen-02-utility.jpg" alt="Utility kitchen with navy overhead cabinet and white base units" loading="lazy"></div>
+          <button class="gallery-arrow prev" aria-label="Previous image" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="gallery-arrow next" aria-label="Next image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="gallery-counter">1 / 2</div>
+        </div>
+        <div class="project-content">
+          <p class="project-index">03 / 07</p>
+          <h3 class="project-title">Taupe Modular Kitchen and Utility</h3>
+          <p class="project-desc">
+            A U-shaped modular kitchen finished in glossy taupe, with an integrated chimney and a
+            tiled backsplash. A compact utility kitchen sits alongside it, built for everyday
+            practicality.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 - Geometric-Pattern Wardrobe Suite -->
+    <article class="project-slide">
+      <div class="project-card">
+        <div class="project-gallery">
+          <div class="gallery-slide is-active"><img src="assets/projects/geo-01-grey.jpg" alt="Grey and white angular-pattern sliding wardrobe" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/geo-02-mauve.jpg" alt="Mauve and grey angular-pattern wardrobe with copper handles" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/geo-03-cream.jpg" alt="Cream and walnut angular-pattern sliding wardrobe beside a bed" loading="lazy"></div>
+          <button class="gallery-arrow prev" aria-label="Previous image" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="gallery-arrow next" aria-label="Next image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="gallery-counter">1 / 3</div>
+        </div>
+        <div class="project-content">
+          <p class="project-index">04 / 07</p>
+          <h3 class="project-title">Geometric-Pattern Wardrobe Suite</h3>
+          <p class="project-desc">
+            One angular wardrobe design carried across three bedrooms, each finished in a
+            different colourway. Grey and white, mauve and copper, cream and walnut, unified by
+            the same confident geometry.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 05 - Full-Home Fluted-Wood Interior -->
+    <article class="project-slide">
+      <div class="project-card">
+        <div class="project-gallery">
+          <div class="gallery-slide is-active"><img src="assets/projects/fullhome-01-tv-marble.jpg" alt="Living room TV unit with backlit marble panel and fluted wood pillar" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-02-tv-ribbed.jpg" alt="Second TV unit wall with dark ribbed panelling and glossy backsplash" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-03-entry-panel.jpg" alt="Entry hallway with fluted wood wall panelling beside the front door" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-04-fluted-wardrobe.jpg" alt="Bedroom sliding wardrobe with fluted glass panels and mirror" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-05-study-desk.jpg" alt="Floating study desk with arched mirror in fluted wood border" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-06-arched-cabinet.jpg" alt="Mint arched-door cabinet with backlit wood interior shelving" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-07-window-seat.jpg" alt="Fitted wardrobe wrapping a window seat in cream and grey" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-08-mirror-trio.jpg" alt="Dressing nook with three round mirrors on a fluted wood panel" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/fullhome-09-linear-wardrobe.jpg" alt="White wardrobe with thin branching line-cutout pattern" loading="lazy"></div>
+          <button class="gallery-arrow prev" aria-label="Previous image" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="gallery-arrow next" aria-label="Next image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="gallery-counter">1 / 9</div>
+        </div>
+        <div class="project-content">
+          <p class="project-index">05 / 07</p>
+          <h3 class="project-title">Full-Home Fluted-Wood Interior</h3>
+          <p class="project-desc">
+            End-to-end woodwork across every room of the home. A recurring fluted-panel language
+            ties the living room, entry, study and bedrooms together, from the TV units to the
+            wardrobes and dressing nooks.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 06 - Teen Bedroom, Neon Edition -->
+    <article class="project-slide">
+      <div class="project-card">
+        <div class="project-gallery">
+          <div class="gallery-slide is-active"><img src="assets/projects/teen-01-neon-bed.jpg" alt="Teen bedroom platform bed with custom neon nameplate sign" loading="lazy"></div>
+          <div class="gallery-slide"><img src="assets/projects/teen-02-pink-wardrobe.jpg" alt="Glossy pink angular-pattern wardrobe with open shelving" loading="lazy"></div>
+          <button class="gallery-arrow prev" aria-label="Previous image" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="gallery-arrow next" aria-label="Next image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="gallery-counter">1 / 2</div>
+        </div>
+        <div class="project-content">
+          <p class="project-index">06 / 07</p>
+          <h3 class="project-title">Teen Bedroom, Neon Edition</h3>
+          <p class="project-desc">
+            A personality-led teen bedroom pairing a glossy pink angular wardrobe with a custom
+            neon nameplate. Playful, considered and built to grow with its owner.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 07 - Sculptural Wall Lighting -->
+    <article class="project-slide">
+      <div class="project-card">
+        <div class="project-gallery">
+          <div class="gallery-slide is-active"><img src="assets/projects/lighting-01-moon.jpg" alt="Backlit sculptural moon-crater wall light on raw concrete wall" loading="lazy"></div>
+        </div>
+        <div class="project-content">
+          <p class="project-index">07 / 07</p>
+          <h3 class="project-title">Sculptural Wall Lighting</h3>
+          <p class="project-desc">
+            A textured, backlit wall sculpture used as a standalone accent piece against raw
+            concrete. A small custom lighting detail that changes the feel of an entire room.
+          </p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="projects-nav">
+    <button class="proj-arrow" id="projPrev" aria-label="Previous project">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <div class="proj-dots" id="projDots" role="tablist" aria-label="Project slides"></div>
+    <button class="proj-arrow" id="projNext" aria-label="Next project">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</section>
+
+<!-- ============ MEET ANIL ============ -->
+<section class="founder" id="founder">
+  <div class="founder-inner">
+    <div class="founder-card">
+
+      <div class="founder-media">
+        <img
+          class="founder-photo"
+          src="assets/anil-photo.jpg"
+          alt="Anil, founder and interior craftsman"
+          loading="lazy"
+          onerror="this.style.display='none'">
+      </div>
+
+      <div class="founder-content">
+        <h2 class="section-title">Meet Anil</h2>
+        <p class="founder-role">Founder &amp; Interior Craftsman</p>
+
+        <p class="founder-bio">
+          For eighteen years, Anil has built interiors the way they are meant to be built,
+          measured, considered, and made to last. He spent three years at Livspace before
+          setting out on his own, and has since led his own team through more than a hundred
+          residential projects, from complete home interiors to modular kitchens, luxury
+          wardrobes, TV units, and custom woodwork.
+        </p>
+        <p class="founder-bio">
+          Today, a team of around fifteen skilled professionals works alongside him, several
+          of them designers and carpenters he has personally trained. His approach has stayed
+          the same from the first project to the hundredth. Quality and precision first,
+          everything else follows from that.
+        </p>
+
+        <div class="founder-stats">
+          <div class="stat-card">
+            <p class="stat-num">18+</p>
+            <p class="stat-label">Years of Experience</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-num">100+</p>
+            <p class="stat-label">Projects Completed</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-num">15+</p>
+            <p class="stat-label">Skilled Team Members</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-num">3 Years</p>
+            <p class="stat-label">Livspace Experience</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+
+    <div class="contact-header">
+      <p class="section-eyebrow">Get In Touch</p>
+      <h2 class="section-title">Let's Build Your Dream Home</h2>
+      <p class="section-subtitle">
+        Reach out for a free consultation or an on-site visit. We will walk through your
+        space, understand what you need, and help you plan interiors that are built to last.
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-info">
+        <ul class="contact-list">
+
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 4.5c0-.55.45-1 1-1h2.7c.46 0 .86.32.97.77l.9 3.6a1 1 0 0 1-.27.98l-1.6 1.6a13.5 13.5 0 0 0 6 6l1.6-1.6a1 1 0 0 1 .98-.27l3.6.9c.45.11.77.51.77.97v2.7c0 .55-.45 1-1 1C10.4 20.15 3.85 13.6 4.5 4.5Z"/>
+              </svg>
+            </span>
+            <div>
+              <p class="contact-label">Phone</p>
+              <a class="contact-value" href="tel:879531336">879531336</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21Z"/>
+                <circle cx="12" cy="9.5" r="2.4"/>
+              </svg>
+            </span>
+            <div>
+              <p class="contact-label">Address</p>
+              <address class="contact-value contact-address">
+                Golden Residency,<br>
+                Hyderabad,<br>
+                Telangana,<br>
+                India
+              </address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="contact-actions">
+          <a href="https://wa.me/918795313336" class="btn btn-primary" target="_blank" rel="noopener">Book Free Site Visit</a>
+        </div>
+      </div>
+
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60867.54862899646!2d78.31942534863282!3d17.544624100000014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8f0075b51e71%3A0x923b2d706f099357!2sGOLDEN%20RESIDENCY!5e0!3m2!1sen!2sin!4v1785838046518!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <a class="map-open-link" href="https://www.google.com/maps/place/?q=place_id:0x3bcb8f0075b51e71:0x923b2d706f099357" target="_blank" rel="noopener">
+          Open in Google Maps
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M9 7h8v8"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <p class="footer-copy">&copy; 2026 Anil Interiors</p>
+  <p class="footer-tagline">Crafted with precision. Built with passion.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
